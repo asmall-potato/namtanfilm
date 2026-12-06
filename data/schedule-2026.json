@@ -1380,7 +1380,7 @@
             "description": "GMMTV Live House @ NamtanFilmLunar",
             "time": "9:30PM (Time in Bangkok)",
             "live": "YouTube : GMMTV Official | TikTok : GMMTV",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2104895463736713496/photo/1",
             "status": "passed"
             
@@ -1424,7 +1424,7 @@
             "description": "GMMTV FANIVAL 2026 : Happy Family",
             "time": "6:30PM (Time in Bangkok)",
             "location": "Union Hall, Union Mall",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2105259164545278106?s=20",
             "status": "passed"
             
@@ -1455,7 +1455,7 @@
             "description": "FANTA Fantasies จุบ เพ้อ ฟิน WIN",
             "time": "3:00PM (Time in Bangkok)",
             "location": "-",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2108534482617987496/photo/2",
             "status": "passed"
             
@@ -1516,7 +1516,7 @@
             "description": "GrabFood MEGAGALE ถูกกว่าชัวร์",
             "time": "6:00PM (Time in Bangkok)",
             "location": "Iconsiam, River Park",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2114692477500457014/photo/3"
             
         }
@@ -1535,7 +1535,7 @@
             "description": "GO HAIR x Namtan & LUNAR @ Shopee Live",
             "time": "12:00PM - 1:00PM (Time in Bangkok)",
             "live": "Shopee Live: GO HAIR ORIGINAL",
-            "artist": "Namtan Tipnaree",
+            "artist": ["Namtan Tipnaree", "Lunar"],
             "url": "https://x.com/gohairoriginal/status/2116757125938483247?a=aE3KUIfdqZJ7leyZk6o&s=20"
         }
     ],
@@ -1554,7 +1554,7 @@
             "description": "NAMTAN FILM FANCON LIVE",
             "time": "1PM (Time in Bangkok)",
             "live": "Instagram: GMMTV",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2120418457464488091?a=9OVQt4KE25jeKifV2S4&s=20"
             
         }
@@ -1564,7 +1564,7 @@
             "description": "NAMTAN FILM GLAMOROUS FANCON",
             "time": "5PM (Time in Bangkok)",
             "location": "Union Hall, Union Mall",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2098655032975704395?s=20"
             
         }
@@ -1574,7 +1574,7 @@
             "description": "NAMTAN FILM GLAMOROUS FANCON",
             "time": "5PM (Time in Bangkok)",
             "location": "Union Hall, Union Mall",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2094696848762265649?s=20"
             
         }
@@ -1584,7 +1584,7 @@
             "description": "NamtanFilm Glamorous Fancon @ GMMTV Live House",
             "time": "9:30PM (Time in Bangkok)",
             "live": "YouTube : GMMTV Official | TikTok : GMMTV",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2122637251293413471?a=609i5bp8AfkP6SHLnN4&s=20"
             
         }
@@ -1599,7 +1599,33 @@
             
         }
     ],
+    "2026-11-21": [
+        {
+            "description": "Perfume Blooming Day",
+            "time": "5PM (Time in Bangkok)",
+            "location": "Moshi Moshi, Central Pinklao (4th floor)",
+            "artist": "Lunar",
+            "url": "https://x.com/GMMTV/status/2122993837329248651/photo/7"
+            
+        }
+    ],
     "2026-11-23": [
+        {
+            "description": "รายการ วันนี้",
+            "time": "11:40AM (Time in Bangkok)",
+            "live": "ช่อง One31",
+            "artist": "Lunar",
+            "url": "https://x.com/GMMTV/status/2123764572414976240/photo/5"
+            
+        },
+        {
+            "description": "EFM DJ Playlist",
+            "time": "15:30 (Time in Bangkok)",
+            "live": "Facebook/Tiktok: EFM station | YouTube: ATIME",
+            "artist": "Lunar",
+            "url": "https://x.com/EFM_STATION/status/2124417348522463236"
+            
+        },
         {
             "description": "BRAND'S Wellness x น้ำตาล ทิพนารี เพื่อนรักนักป้ายยา",
             "time": "8PM (Time in Bangkok)",
@@ -1611,21 +1637,29 @@
     ],
     "2026-11-25": [
         {
-            "description": "Paloy x PEANUTS Exclusive Pop-up",
-            "time": "6PM (Time in Bangkok)",
-            "location": "Zone B, Central Ladprao",
+            "description": "Paloy Studio x PEANUTS world",
+            "time": "5PM-7PM (Time in Bangkok)",
+            "location": "Central Ladprao, 1st Floor",
             "artist": "NamtanFilm",
             "url": "https://www.instagram.com/p/DgALiKdGhKU/"
             
+        },
+        {
+            "description": "D-nee x Lunar",
+            "time": "18.00 - 19.00 (Time in Bangkok)",
+            "live": "Tiktok: @dneethailand",
+            "artist": "Lunar",
+            "url": "https://x.com/dneethailand/status/2125092049980625121"
+            
         }
     ],
-    "2026-11-26": [
+    "2026-11-27": [
         {
-            "description": "Live Matrix Hair Party Film x Lunar",
-            "time": "7:30PM (Time in Bangkok)",
-            "live": "Shopee: Matrix Professional Official",
-            "artist": "Film Rachanun",
-            "url": "https://x.com/GMMTV/status/2124843412667118052/photo/17"
+            "description": "Jula's Herb with Lunar & DJ NUI",
+            "time": "8PM (Time in Bangkok)",
+            "live": "Tiktok: julaherbthailand",
+            "artist": "Lunar",
+            "url": "https://x.com/GMMTV/status/2125202474286088346/photo/7"
             
         }
     ],
@@ -1634,7 +1668,7 @@
             "description": "GMMTV STARLYMPICS 2026",
             "time": "2PM (Time in Bangkok)",
             "location": "Impact Arena, Muang Thong Thani",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2100162930318983254"
             
         }
@@ -1657,6 +1691,26 @@
             
         }
     ],
+    "2026-11-30": [
+        {
+            "description": "ไม่เทรวม LIVE",
+            "time": "6PM (Time in Bangkok)",
+            "live": "Facebook/YouTube: กรุงเทพมหานคร",
+            "artist": "Lunar",
+            "url": "https://x.com/bangkokbma/status/2126905063792918960?a=NG2LiQOVh6fixhyI_Is&s=20"
+            
+        }
+    ],
+    "2026-12-01": [
+        {
+            "description": "Amaze Food ฟรีเวอออร์",
+            "time": "2PM (Time in Bangkok)",
+            "location": "Activity Area, 1st Floor, East Building, True Digital Park",
+            "artist": "Lunar",
+            "url": "https://x.com/GMMTV/status/2126286583422943441/photo/6"
+            
+        }
+    ],
     "2026-12-03": [
         {
             "description": "Asian Academy Creative Awards 2026",
@@ -1664,6 +1718,14 @@
             "location": "Capitol Theatre, Singapore",
             "artist": "Namtan Tipnaree",
             "url": "https://www.instagram.com/p/Df_Um9BDQq6/?utm_source=ig_web_copy_link&dmpr=NTc4MTIwNjQ2YQ=="
+            
+        },
+        {
+            "description": "SmartHeart Gold Cat LIVE",
+            "time": "19:30-21:30 (Time in Bangkok)",
+            "live": "TikTok LIVE : SmartHeart Gold",
+            "artist": "Lunar",
+            "url": "https://x.com/SmartHeart_Gold/status/2128359826166296790?a=_lXZoH2nokxwbQ4OLSU&s=20"
             
         }
     ],
@@ -1677,12 +1739,52 @@
             
         }
     ],
+    "2026-12-05": [
+        {
+            "description": "THE MALL LIFESTORE POP CUTIES",
+            "time": "6:00PM (Time in Bangkok)",
+            "location": "DINING GARDEN, 5F THE MALL LIFESTORE NGAMWONGWAN",
+            "artist": "Lunar",
+            "url": "https://x.com/GMMTV/status/2128095642061025594/photo/7"
+            
+        }
+    ],
+    "2026-12-07": [
+        {
+            "description": "LUNAR BIRTHDAY",
+            "time": "-",
+            "location": "-",
+            "artist": "Lunar",
+            "url": "-"
+            
+        }
+    ],
+    "2026-12-08": [
+        {
+            "description": "Prada Holiday 2026 Cocktail Party",
+            "time": "6:00PM (Time in Bangkok)",
+            "location": "Prada, G Floor, The Emporium",
+            "artist": "Namtan Tipnaree",
+            "url": "https://x.com/GMMTV/status/2128824787829149905/photo/6"
+            
+        }
+    ],
+    "2026-12-12": [
+        {
+            "description": "Hello Sunshine, Hello Best Skin with Film & Lunar",
+            "time":  "12:00-13:00 (Time in Bangkok)",
+            "live": "L’Oréal Shopee live",
+            "artist": ["Film Rachanun", "Lunar"],
+            "url": "https://x.com/LOrealParisTH/status/2128700824259813562?a=3spApapun2WlzgByKpk&s=20"
+            
+        }
+    ],
     "2026-12-13": [
         {
             "description": "NAMTANFILM - DOUBLE TROUBLE WITH LUNAR IN HO CHI MINH CITY",
             "time":  "16:00 (Time in Vietnam)",
             "location": "C30 Stage, Ho Chi Minh City",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2116395565508632585?a=tVRowLGysd_G3L_znKo&s=20"
             
         }
@@ -1692,119 +1794,47 @@
             "description": "FILM & LUNAR 1st FAN MEETING IN KUALA LUMPUR",
             "time":  "3:30 (Time in Malaysia)",
             "location": "JioSpace, Kuala Lumpur",
-            "artist": "Film Rachanun",
+            "artist": ["Film Rachanun", "Lunar"],
             "url": "https://x.com/sanyansiyu29/status/2113450360065134670"
+            
+        }
+    ],
+    "2026-12-24": [
+        {
+            "description": "SF Friends Screening Marvel Studios' Avengers: Doomsday",
+            "time":  "17:30 (Time in Bangkok)",
+            "location": "SFW CentralWorld, WORLD MAX CINEMA",
+            "artist": ["NamtanFilm", "Lunar"],
+            "url": "https://x.com/WeLoveSF/status/2128840053598421495/photo/1"
+            
+        },
+        {
+            "description": "KING POWER CELEBRATION 2027: LET THE JOY MOVE YOU",
+            "time":  "6:00 (Time in Bangkok)",
+            "location": "King Power Rangnam",
+            "artist": "Lunar",
+            "url": "https://x.com/KingPowerhq/status/2128821621754654833?a=ukwRghCeK8NRuWDbs0E&s=20"
+            
+        }
+    ],
+    "2026-12-26": [
+        {
+            "description": "Sweet Year-End · Meet Namtan",
+            "time":  "-",
+            "location": "China (Not publicly disclosed)",
+            "artist": "Namtan Tipnaree",
+            "url": "https://x.com/GMMTV/status/2128097438410141931?a=3xkOvvXcuexBK7n6L-Q&s=20"
+            
+        }
+    ],
+    "2026-12-27": [
+        {
+            "description": "Starlight Gathering · Meet Film",
+            "time":  "-",
+            "location": "China (Not publicly disclosed)",
+            "artist": "Film Rachanun",
+            "url": "https://x.com/GMMTV/status/2128098525041050091?a=Gzd5jugULVWjUOQWYLk&s=20"
             
         }
     ]
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
