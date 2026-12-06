@@ -1,143 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="CSS/styles.css">
-    <link rel="stylesheet" href="CSS/series-social.css">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&display=swap" rel="stylesheet">
-    <title>NAMTANFILM | SERIES</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Series | NAMTANFILM</title>
+  <meta name="description" content="The series Namtan Tipnaree and Film Rachanun have starred in together.">
+  <meta name="theme-color" content="#f2f4f9">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2a14 14 0 0 0 0 28z' fill='%232b55e0'/%3E%3Cpath d='M16 2a14 14 0 0 1 0 28z' fill='%23f0bc1c'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Bai+Jamjuree:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/site.css">
+  <link rel="stylesheet" href="CSS/pages.css">
+  <script src="JS/site.js" defer></script>
+  <script src="JS/pages.js" defer></script>
 </head>
 <body>
-    <header class="header-wallpaper-sub">
-        <div class="header-container">
-            <h1 class="logo">
-                <span class="blue">NAMTAN</span><span class="yellow">FILM</span>
-            </h1>
-            <button class="nav-toggle" aria-label="toggle navigation">
-            ☰
-            </button>
-            <div id="navigation"></div>
-
-            
-
+  <div id="site-header"></div>
+  <main id="main">
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+      </ol>
+    </nav>
+    <h1>Series</h1>
+    <p class="page-head__intro">The series Namtan Tipnaree and Film Rachanun have starred in together.</p>
+  </div>
+</header>
+<div class="wrap page-body">
+  <ul class="series-cards">
+    <li>
+      <div class="series-card series-card--plain">
+        <div class="poster">
+          <img src="Images/web/series-last-twilight.jpg" alt="" loading="lazy" decoding="async">
         </div>
-       
-        
-    </header>
-    
-
-    <main>
-        <h2 >Series</h2>
-        <div class="series-container">
-            <div class="column">
-                <h3 >LAST TWILIGHT</h3>
-                <!-- Updated link -->
-                    <img src="Images/sub%20series/last-twilight-premiere-poster-v0-7m1x4roofgzb1.jpg" alt="LAST TWILIGHT">
-
-               
-            </div>
-            <div class="column">
-                <h3 >PLOY'S YEARBOOK</h3>
-                    <img src="Images/sub%20series/MV5BMmM2ODFhMjEtOTdhOS00MGNjLWI1ZTgtMTU3MTk5NTQ2NjAyXkEyXkFqcGdeQXVyNTkzNjEwMjI@._V1_FMjpg_UX1000_.jpg" alt="PLOY'S YEARBOOK">
-            </div>
-
-            <div class="column">
-                <h3 >PLUTO SERIES</h3>
-                <a href="pluto.html"> 
-                    <img src="Images/sub%20series/GZHk81nbgAA_6QJ.jfif" alt="Pluto Series">
-                </a>
-            </div>
-
-            <div class="column">
-                <h3>GIRL RULES SERIES</h3>
-                <a href="GirlRules.html"> 
-                    <img src="Images/sub%20series/HB1DZY-b0AAj19F.jpg" alt="Girl Rules Series">
-                </a>
-            </div>
-
-            <div class="column">
-                <h3>Her รักของเธอ</h3>
-                <a href="her.html"> 
-                    <img src="Images/sub%20series/G6mLCh_a4AAtMK2.jpeg" alt="Her รักของเธอ">
-                </a>
-            </div>
-            
+        <h2 class="series-card__name">Last Twilight</h2>
+      </div>
+    </li>
+    <li>
+      <div class="series-card series-card--plain">
+        <div class="poster">
+          <img src="Images/web/series-ploys-yearbook.jpg" alt="" loading="lazy" decoding="async">
         </div>
-
-
-    </main>
-
-    <div id="footer-container"></div>
-        
-    
-        <script>
-
-        // footer
-            fetch('footer.html')
-            .then(response => response.text())
-            .then(data => {
-                document.getElementById('footer-container').innerHTML = data;
-            })
-            .catch(error => console.error('Error loading footer:', error));
-            
-        // Fetch navigation list from navigation.html
-        document.addEventListener("DOMContentLoaded", function () {
-            fetch('https://asmall-potato.github.io/namtanfilm/navigation.html')
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById('navigation').innerHTML = data;
-
-                    // Now attach the event listener after navigation is loaded
-                    const navToggle = document.querySelector(".nav-toggle");
-                    const navMenu = document.querySelector("#navigation ul");
-
-                    navToggle.addEventListener("click", function () {
-                        navMenu.classList.toggle("showing");
-                    });
-                })
-                .catch(error => console.error('Error loading navigation:', error));
-        });
-            
-        // Scroll reveal effect
-        const sections = document.querySelectorAll('section');
-        const options = {
-        root: null,
-        threshold: 0.1,
-        };
-        
-        const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-        if (entry.isIntersecting) {
-        entry.target.classList.add('animate__animated', 'animate__fadeInUp');
-        observer.unobserve(entry.target);
-        }
-        });
-        }, options);
-        
-        sections.forEach(section => {
-        observer.observe(section);
-        });
-        
-        // Change header transparency on scroll
-        const header = document.querySelector('.header-container');
-        window.addEventListener('scroll', function() {
-        const scrollPosition = window.scrollY;
-        header.style.backgroundColor = scrollPosition > 50 ? 'rgba(255, 255, 255, 0.9)' : 'rgba(255, 255, 255, 0)';
-        });
-/*
-            //hamburger for only display at mobile devices
-        document.querySelector('.nav-toggle').addEventListener('click', function() {
-        document.querySelector('nav ul').classList.toggle('showing');
-        });
-*/
-       
-        </script>
-        </body>
-        </html>
-        
-
-
-
+        <h2 class="series-card__name">Ploy’s Yearbook</h2>
+      </div>
+    </li>
+    <li>
+      <a class="series-card" href="pluto.html">
+        <div class="poster">
+          <img src="Images/web/series-pluto.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <h2 class="series-card__name">Pluto</h2>
+        <p class="series-card__thai" lang="th">นิทาน ดวงดาว ความรัก</p>
+        <p class="series-card__more">Trailer, cast, videos and more</p>
+      </a>
+    </li>
+    <li>
+      <a class="series-card" href="GirlRules.html">
+        <div class="poster">
+          <img src="Images/web/series-girl-rules.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <h2 class="series-card__name">Girl Rules</h2>
+        <p class="series-card__thai" lang="th">กฎหลัก ห้ามรักเธอ</p>
+        <p class="series-card__more">Trailer, cast, videos and more</p>
+      </a>
+    </li>
+    <li>
+      <a class="series-card" href="her.html">
+        <div class="poster">
+          <img src="Images/web/series-her.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <h2 class="series-card__name">Her</h2>
+        <p class="series-card__thai" lang="th">รักของเธอ</p>
+        <p class="series-card__more">Trailer, cast, videos and more</p>
+      </a>
+    </li>
+    <li>
+      <a class="series-card" href="liye.html">
+        <div class="poster">
+          <img src="Images/web/series-lost-in-your-eyes.jpg" alt="" loading="lazy" decoding="async">
+        </div>
+        <h2 class="series-card__name">Lost in your eyes</h2>
+        <p class="series-card__thai" lang="th">คนเดียวในสายตา</p>
+        <p class="series-card__more">Trailer, cast, videos and more</p>
+      </div>
+    </li>
+  </ul>
+</div>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
