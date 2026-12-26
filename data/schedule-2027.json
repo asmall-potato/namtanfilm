@@ -14,8 +14,30 @@
             "description": "2027 NAMTAN & FILM 1ST FAN MEETING IN SEOUL",
             "time": "3:00 PM (KST)",
             "location": "Cube Convention Center",
-            "artist": "NamtanFilm",
+            "artist": ["NamtanFilm", "Lunar"],
             "url": "https://x.com/GMMTV/status/2120396102759280798?a=RziXpcPSniehx2jUJs4&s=20"
+            
+        }
+    ],
+    "2027-02-27": [
+        {
+            "description": "ULLAVEE LOVE BEYOND TIME CONCERT (Special Guest)",
+            "time": "6PM (Time in Thailand)",
+            "location": "BITEC, Bangna Hall 98-99",
+            "Live": "Live Streaming by TTM LIVE / RERUN by TTM LIVE",
+            "artist": "Lunar",
+            "url": "https://x.com/GMMTV/status/2136628071759560975"
+            
+        }
+    ],
+    "2027-02-28": [
+        {
+            "description": "ULLAVEE LOVE BEYOND TIME CONCERT (Special Guest)",
+            "time": "6PM (Time in Thailand)",
+            "location": "BITEC, Bangna Hall 98-99",
+            "Live": "Live Streaming by TTM LIVE / RERUN by TTM LIVE",
+            "artist": "Lunar",
+            "url": "https://x.com/GMMTV/status/2136628071759560975"
             
         }
     ],
